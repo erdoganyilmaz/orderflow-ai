@@ -1,0 +1,39 @@
+name: Story / Task
+description: Track an engineering task with acceptance criteria and Definition of Done
+title: "[ORD-XX] "
+labels: ["story"]
+body:
+  - type: input
+    id: ticket_id
+    attributes:
+      label: Ticket ID
+      placeholder: "ORD-02"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area / Component
+      options:
+        - Core & Domain
+        - Cloud & Infrastructure (AWS / Docker / K8s)
+        - Messaging & Reliability (Kafka / Resilience)
+        - Observability & CI/CD
+        - AI Ops (RAG / MCP)
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria & Tests
+      placeholder: "- [ ] Unit and integration tests pass\n- [ ] ArchUnit rules pass"
+    validations:
+      required: true
+  - type: checkboxes
+    id: dod
+    attributes:
+      label: Definition of Done
+      options:
+        - label: TDD cycle followed and `mvn -B clean verify` passes
+        - label: ArchUnit hexagonal boundary rules green
+        - label: ADR / README documentation updated if applicable

@@ -1,0 +1,43 @@
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.properties
+
+# IDEs, Editors & AI Tooling
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+.claude/
+.cursor/
+.gemini/
+.agent/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment, Local Profiles & Secrets
+.env
+.env.*
+!.env.example
+src/main/resources/application-local.yml
+src/main/resources/application-secret*.yml
+
+# Local Containers & Logs
+.localstack/
+docker-data/
+*.log
+logs/
+tmp/
+
+# Local Study Notes, Sprint Tracking & Planning Scratchpads
+docs/superpowers/
+docs/project/
+docs/notes/
+*.local.md
