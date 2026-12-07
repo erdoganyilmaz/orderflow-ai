@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: orderflow-ai
+  # Virtual Threads will be benchmarked and enabled in ORD-15 (Sprint 3)
+  # threads:
+  #   virtual:
+  #     enabled: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      probes:
+        enabled: true
